@@ -12,9 +12,7 @@ This is where we keep the code from our Coding Club workshops. Came to one and w
 
 Each workshop gets **its own folder**, numbered in the order we do them (`01-...`, `02-...`). Inside you'll find a README explaining what we built, the code, and sometimes the slides.
 
-Most workshops have **two notebooks**:
-- **Workshop:** exercises for you to complete
-- **Solutions:** the same thing, already solved (try first, peek only if you're stuck)
+The notebook in each folder is the solved version, so you can run it from start to finish and change whatever you want.
 
 ---
 
